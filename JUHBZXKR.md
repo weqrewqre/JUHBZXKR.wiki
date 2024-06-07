@@ -1,1 +1,5 @@
-JUHBZXKR
+The application is designed specifically to enhance observation skills. It features diverse patterns and is suitable for players of all ages. In the starting interface, you can choose different levels based on your preferences and abilities, each corresponding to a different number of images. You can choose 2, 3, 4, or even more to meet your challenge needs.
+After starting, you will face several different patterns that are clearly displayed on the screen, and you need to carefully observe and remember their appearance within the specified time. As time goes on, the transparency of the pattern will gradually decrease, which will increase the difficulty of observation and test your observation and concentration.
+After the transparency is completely reduced, you need to quickly find the image that matches the previously observed pattern from multiple patterns on the screen within the specified time. Every successful match will bring you a sense of achievement and allow you to continue challenging higher difficulty levels.
+
+# **Email:[gtfdsfsdqdc8z0ketvv@hotmail.com](mailto:gtfdsfsdqdc8z0ketvv@hotmail.com)**
